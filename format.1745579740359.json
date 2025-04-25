@@ -1,0 +1,148 @@
+{
+	"code": 0,
+	"data": [
+		{
+			"advanced_widgets_groups": {
+				"groups": [
+					{
+						"fetch_types": [
+							"guos_test",
+							"note_next_step",
+							"second_jump_bar",
+							"cooperate_binds",
+							"note_collection",
+							"rec_next_infos",
+							"image_stickers",
+							"image_filters",
+							"product_review",
+							"related_search",
+							"cooperate_comment_component",
+							"image_goods_cards",
+							"ads_goods_cards",
+							"ads_comment_component",
+							"goods_card_v2",
+							"image_template",
+							"buyable_goods_card_v2",
+							"ads_engage_bar",
+							"challenge_card",
+							"cooperate_engage_bar",
+							"guide_post",
+							"pgy_comment_component",
+							"pgy_engage_bar",
+							"bar_below_image",
+							"aigc_collection",
+							"co_produce",
+							"widgets_ndb",
+							"next_note_guide",
+							"pgy_bbc_exp",
+							"async_group",
+							"super_activity",
+							"widgets_enhance",
+							"music_player",
+							"soundtrack_player"
+						],
+						"mode": 1
+					},
+					{
+						"fetch_types": [
+							"guos_test",
+							"vote_stickers",
+							"bullet_comment_lead",
+							"note_search_box",
+							"interact_pk",
+							"interact_vote",
+							"guide_heuristic",
+							"share_to_msg",
+							"follow_guide",
+							"note_share_prompt_v1",
+							"sync_group",
+							"group_share",
+							"share_guide_bubble",
+							"widgets_share",
+							"guide_navigator"
+						],
+						"mode": 0
+					}
+				]
+			},
+			"collected_count": 6,
+			"comments_count": 35,
+			"corner_tag": [],
+			"cursor_score": "1745579093.9790",
+			"debug_info": {
+				"videofeedLazyLoadScore": "0.057597086"
+			},
+			"desc": "下个月要去北京纯蹦几天，可以科普一下各店的风格 气氛 门票和酒水嘛？拜托了！\n#北京酒吧[话题]# #工体酒吧[话题]# #工体西路酒吧[话题]# #嘻哈酒吧[话题]##北京旅游[话题]#",
+			"dislike_optional": {
+				"follow_user": false
+			},
+			"display_title": "收集北京酒吧信息 ",
+			"generate_item_index": 20,
+			"has_music": false,
+			"id": "6807ad1b000000001d0397e7",
+			"images_list": [
+				{
+					"fileid": "1040g2sg31gj63vp73i7049b5d1h49bvhk17ifi8",
+					"height": 1600,
+					"need_load_original_image": false,
+					"original": "",
+					"trace_id": "1040g2sg31gj63vp73i7049b5d1h49bvhk17ifi8",
+					"url": "http://sns-na-i3.xhscdn.com/1040g2sg31gj63vp73i7049b5d1h49bvhk17ifi8?imageView2/2/w/576/format/heif/q/58%7CimageMogr2/strip&redImage/frame/0/enhance/4&ap=11&sc=HF_PRV",
+					"url_multi_level": {
+						"high": "http://sns-na-i3.xhscdn.com/1040g2sg31gj63vp73i7049b5d1h49bvhk17ifi8?imageView2/2/w/576/format/heif/q/75%7CimageMogr2/strip&redImage/frame/0/enhance/4&ap=11&sc=HF_PRV",
+						"low": "http://sns-na-i3.xhscdn.com/1040g2sg31gj63vp73i7049b5d1h49bvhk17ifi8?imageView2/2/w/576/format/heif/q/75%7CimageMogr2/strip&redImage/frame/0/enhance/4&ap=11&sc=HF_PRV",
+						"medium": "http://sns-na-i3.xhscdn.com/1040g2sg31gj63vp73i7049b5d1h49bvhk17ifi8?imageView2/2/w/576/format/heif/q/75%7CimageMogr2/strip&redImage/frame/0/enhance/4&ap=11&sc=HF_PRV"
+					},
+					"url_size_large": "http://sns-na-i3.xhscdn.com/1040g2sg31gj63vp73i7049b5d1h49bvhk17ifi8?imageView2/2/w/1440/format/heif/q/45&redImage/frame/0&ap=11&sc=HF_DTL",
+					"width": 1200
+				}
+			],
+			"inlikes": false,
+			"is_ads": false,
+			"is_top_show_eco_officer_note": false,
+			"is_tracking": false,
+			"is_tracking_upgrade": false,
+			"last_update_time": 0,
+			"likes": 12,
+			"model_type": "note",
+			"name": "收集北京酒吧信息",
+			"rec_extra_info": "{\"followConductVideoTime\":\"-1\",\"followConductReason\":\"关注作者，不错过精彩内容\",\"needInnerSharePrompt\":\"false\",\"needSharePrompt\":\"false\",\"followConductNoteTime\":\"7\",\"followConductFlag\":\"true\"}",
+			"rec_params": "{\"isNiceNote\":0,\"hfTrackId\":\"2epv67cjbzshvrsytmgfz\"}",
+			"recommend": {
+				"category_id": "c00000000000000000000872",
+				"category_name": "城市出行",
+				"dark_icon": "",
+				"desc": "",
+				"icon": "",
+				"is_activate_search": false,
+				"is_followed_topic": false,
+				"is_super_topic": false,
+				"mf_topic_id": "",
+				"mf_topic_name": "",
+				"predict_click_ratio": 0.24608886,
+				"target_id": "",
+				"target_name": "",
+				"topic_id": "",
+				"topic_name": "",
+				"topic_sub_type": "",
+				"topic_type": "",
+				"track_id": "es_ES@2epv666ezmb5708lheqt0",
+				"type": "",
+				"videofeed_lazy_load_score": 0.057597086
+			},
+			"timestamp": 1745333531,
+			"title": "收集北京酒吧信息",
+			"track_id_mix_rank": "2epv67cjbzshvrsytmgfz",
+			"type": "normal",
+			"user": {
+				"followed": false,
+				"fstatus": "none",
+				"images": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo314n6s67bmk0g49b5d1h49bvh0tn5gf8?imageView2/2/w/80/format/jpg",
+				"nickname": "Winggggs",
+				"userid": "58d2a24450c4b45ecba6aff1"
+			},
+			"widgets_context": "{\"flags\":{},\"author_id\":\"58d2a24450c4b45ecba6aff1\",\"author_name\":\"Winggggs\"}"
+		}
+	],
+	"success": true
+}
