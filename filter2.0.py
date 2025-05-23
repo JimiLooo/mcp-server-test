@@ -61,7 +61,6 @@ def response(flow: http.HTTPFlow):
     if "api/sns/v6/homefeed" in flow.request.pretty_url:
         try:
             data = json.loads(flow.response.text)
-            print(11111)
             # 检查结构并过滤
             if "data" in data:
                 original_items = data["data"]
@@ -70,7 +69,6 @@ def response(flow: http.HTTPFlow):
                 filtered_items = [
                     item for item in original_items if item.get("comments_count", 0) > 0
                 ]
-                print(22222)
                 # 更新数据
                 data["data"] = filtered_items
                 flow.response.text = json.dumps(data)
