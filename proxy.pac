@@ -10,19 +10,24 @@ const config = [
 	{ proxy: DIRECT, pattern: /^localhost$/ },
 	{ proxy: DIRECT, pattern: /\.tapd\.cn$/ },
 	{ proxy: DIRECT, pattern: /\.lanhuapp\.com$/ },
+	{ proxy: DIRECT, pattern: /\.mdnice\.com$/ },
+	{ proxy: DIRECT, pattern: /\.apifox\.com$/ },
 
 	{ proxy: WHISTLE, pattern: /\.caihuoxia\.com$/ },
 	{ proxy: WHISTLE, pattern: /\.zhuanzhuan\.com$/ },
 	{ proxy: WHISTLE, pattern: /\.zhuanspirit\.com$/ },
 	{ proxy: WHISTLE, pattern: /\.zhuanstatic\.com$/ },
+	{ proxy: WHISTLE, pattern: /\.58.com\.com$/ },
+	{ proxy: WHISTLE, pattern: /\.58cdn.com\.com$/ },
 
 	{ proxy: MITM, pattern: /\.douyin\.com$/ }
 ];
 
 function FindProxyForURL(url, host) {
+	console.log(host, 'host');
 	for (let i = 0; i < config.length; i++) {
-		if (rules[i].pattern.test(host)) {
-			return rules[i].proxy;
+		if (config[i].pattern.test(host)) {
+			return config[i].proxy;
 		}
 	}
 	return DEFAULT; // 默认走 ClashX
