@@ -19,7 +19,7 @@
 之前笔者就遇到过这样的场景：
 
 > 本地起了 Whistle（监听 8899 端口）进行工作开发，同时 ClashX 设置为系统代理科学上网。  
-> 在 Chrome 通过里 SwitchyOmega 插件使网络请求走 Whistle，但是发现在 Chrom 浏览器里就无法再使用谷歌搜索，遇到这种问题大家也是八仙过海：
+> 在 Chrome 通过里 SwitchyOmega 插件使网络请求走 Whistle，但是发现在 Chrome 浏览器里就无法再使用谷歌搜索，遇到这种问题大家也是八仙过海：
 >
 > - 1.Chrome 只用来开发，再开一个浏览器（Edge）进行搜索
 >

@@ -1,0 +1,21 @@
+{
+  "name": "my-proxy",
+  "version": "1.0.0",
+  "description": "",
+  "main": "pac-server.js",
+  "scripts": {
+    "start": "mitmweb --listen-port 6000 -s index.py",
+    "start-pac": "node pac-server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jimi331492/proxy-filter.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Jimi331492/proxy-filter/issues"
+  },
+  "homepage": "https://github.com/Jimi331492/proxy-filter#readme"
+}

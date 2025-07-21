@@ -1,7 +1,7 @@
 const DIRECT = 'DIRECT';
 const DEFAULT = 'PROXY 127.0.0.1:7890'; //ClashX
 const WHISTLE = 'PROXY 127.0.0.1:8899'; //Web开发
-const MITM = 'PROXY 127.0.0.1:6000'; //抓包
+// const MITM = 'PROXY 127.0.0.1:6000'; //抓包
 
 // 扁平化规则列表（顺序决定优先级）
 const config = [
@@ -14,6 +14,7 @@ const config = [
 	{ proxy: DIRECT, pattern: /\.apifox\.com$/ },
 	{ proxy: DIRECT, pattern: /\.italent\.com$/ },
 	{ proxy: DIRECT, pattern: /\.58corp\.com$/ },
+	{ proxy: DIRECT, pattern: /\.qq\.com$/ },
 
 	{ proxy: WHISTLE, pattern: /\.caihuoxia\.com$/ },
 	{ proxy: WHISTLE, pattern: /\.zhuanzhuan\.com$/ },
@@ -22,7 +23,7 @@ const config = [
 	{ proxy: WHISTLE, pattern: /\.58\.com$/ },
 	{ proxy: WHISTLE, pattern: /\.58cdn\.com$/ },
 
-	{ proxy: MITM, pattern: /\.douyin\.com$/ }
+	// { proxy: MITM, pattern: /\.douyin\.com$/ }
 ];
 
 function FindProxyForURL(url, host) {
