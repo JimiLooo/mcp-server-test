@@ -1,5 +1,5 @@
 const DIRECT = 'DIRECT';
-const DEFAULT = 'PROXY 127.0.0.1:7890'; //ClashX
+const DEFAULT = 'PROXY 127.0.0.1:7897'; //ClashX
 const WHISTLE = 'PROXY 127.0.0.1:8899'; //Web开发
 // const MITM = 'PROXY 127.0.0.1:6000'; //抓包
 
@@ -21,7 +21,7 @@ const config = [
 	{ proxy: WHISTLE, pattern: /\.zhuanspirit\.com$/ },
 	{ proxy: WHISTLE, pattern: /\.zhuanstatic\.com$/ },
 	{ proxy: WHISTLE, pattern: /\.58\.com$/ },
-	{ proxy: WHISTLE, pattern: /\.58cdn\.com$/ },
+	{ proxy: WHISTLE, pattern: /\.58cdn\.com$/ }
 
 	// { proxy: MITM, pattern: /\.douyin\.com$/ }
 ];

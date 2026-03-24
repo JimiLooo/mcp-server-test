@@ -17,5 +17,14 @@
   "bugs": {
     "url": "https://github.com/Jimi331492/proxy-filter/issues"
   },
-  "homepage": "https://github.com/Jimi331492/proxy-filter#readme"
+  "homepage": "https://github.com/Jimi331492/proxy-filter#readme",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.80.0",
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "dotenv": "^17.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^6.0.2"
+  }
 }

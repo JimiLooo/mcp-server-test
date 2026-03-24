@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "simple-stdio-server": {
+            "type": "stdio",
+            "command": "${userHome}/.nvm/versions/node/v14.21.3/bin/node",
+            "args": [
+                "/Users/jimi/Desktop/My/my-mitproxy/mcp-stdio-server.js"
+            ]
+        }
+    }
+}
